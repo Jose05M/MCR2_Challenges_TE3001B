@@ -104,9 +104,7 @@ signal_processing/
 
 **📄 Report** &nbsp; [Minireto_semana1.pdf](report/Minireto_semana1.pdf)
 **📅 Submission date** &nbsp; 18/feb/2026
-**👨‍🏫 Instructor** &nbsp; Luis Ricardo Salgado Garza
 
-**🎥 Demo video** &nbsp; [video_reto_semana1_MCR2](https://youtu.be/o1mtZCxGZms)
 
 | Member                         | ID         |
 |---------------------------------|------------|

@@ -155,7 +155,6 @@ pwm_publisher/
 
 **📄 Report** &nbsp; [Minireto_Semana3.pdf](report/Minireto_Semana3.pdf)
 **📅 Submission date** &nbsp; 04/mar/2026
-**🎥 Demo video** &nbsp; [video_reto_semana3_MCR2](https://youtu.be/j9zVz_eDtaE)
 
 | Member                         | ID         |
 |---------------------------------|------------|

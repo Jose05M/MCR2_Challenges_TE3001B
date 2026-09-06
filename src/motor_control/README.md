@@ -199,7 +199,6 @@ motor_control/
 
 **📄 Report** &nbsp; [Mini-reto_ semana2.pdf](report/Mini-reto_%20semana2.pdf)
 **📅 Submission date** &nbsp; 26/feb/2026
-**🎥 Demo video** &nbsp; [video_reto_semana2_MCR2](https://youtu.be/qfFP-Em9IwY)
 
 | Member                         | ID         |
 |---------------------------------|------------|

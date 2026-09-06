@@ -181,7 +181,6 @@ control_motor_challenge/
 
 **📄 Report** &nbsp; [reporte_final.pdf](report/reporte_final.pdf)
 **📅 Submission date** &nbsp; 13/mar/2026
-**🎥 Demo video** &nbsp; [video_reto_final_MCR2](https://youtu.be/kC0vWSkkP8s)
 **🔗 Source repository** &nbsp; [github.com/Jose05M/challenge_control_PID_using_ROS2](https://github.com/Jose05M/challenge_control_PID_using_ROS2)
 
 &ensp;&ensp;Four experiments were run with the final closed-loop controller (plots in
