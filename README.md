@@ -53,6 +53,7 @@ ros2_challenge1/
 │   ├── motor_control/              # Week 2
 │   ├── pwm_publisher/              # Week 3
 │   └── control_motor_challenge/    # Final Challenge (system ID + closed-loop PID)
+├── docker/                         # optional container setup (see §5.1)
 ├── build/ install/ log/            # colcon artifacts (gitignored)
 └── .gitignore
 ```
@@ -67,6 +68,9 @@ ros2_challenge1/
   needed to flash the ESP32 firmware referenced (as external code) by those two
   packages — see their own READMEs for details.
 
+&ensp;&ensp;Alternatively, with only Docker installed, the scripts in [docker/](docker/)
+provide both ROS 2 and the micro-ROS agent — see [§5.1](#51-using-docker-no-local-ros-2-install).
+
 ## 5. How To Build
 
 ```bash
@@ -77,6 +81,25 @@ source install/setup.bash
 # a single package
 colcon build --packages-select <package_name>
 ```
+
+### 5.1 Using Docker (no local ROS 2 install)
+
+&ensp;&ensp;If ROS 2 Humble can't be installed on your distro, the helper scripts in
+[docker/](docker/) run everything inside a container (the repo is mounted at `/workspace`):
+
+```bash
+docker pull osrf/ros:humble-desktop   # once: download the ROS 2 base image
+./docker/build.sh                     # build the mi-ros2 image (once, or after editing the Dockerfile)
+./docker/run.sh                       # start the container; then inside: colcon build
+./docker/shell.sh                     # open extra terminals in the running container
+./docker/agent.sh                     # micro-ROS agent for the ESP32 (run from a host terminal)
+```
+
+&ensp;&ensp;`agent.sh` replaces the `ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyUSB0`
+step in [pwm_publisher §6.2](src/pwm_publisher/README.md#62-start-the-micro-ros-agent-connects-to-the-esp32-over-serial)
+and [control_motor_challenge §6.2](src/control_motor_challenge/README.md#62-stage-1--identify-the-real-motor)/[§6.3](src/control_motor_challenge/README.md#63-stage-2--run-the-closed-loop-pid-challenge),
+running the agent in its own container (serial on `/dev/ttyUSB0` by default). Run
+`./docker/agent.sh help` for other devices and WiFi mode.
 
 ## 6. Related Repository
 
